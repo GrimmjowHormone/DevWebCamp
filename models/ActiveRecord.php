@@ -174,7 +174,7 @@ class ActiveRecord
 
 
         $resultado = self::consultarSQL($query);
-        return array_shift($resultado);
+        return $resultado;
     }
 
     //traer un total de registros
